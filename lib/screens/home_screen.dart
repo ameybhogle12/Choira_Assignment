@@ -6,6 +6,7 @@ import 'package:provider/provider.dart';
 import '../providers/favorites_provider.dart';
 import '../providers/player_provider.dart';
 import '../providers/track_list_provider.dart';
+import '../screens/favorites_screen.dart';
 import '../widgets/mini_player.dart';
 import '../widgets/track_tile.dart';
 
@@ -66,7 +67,18 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Choira Music')),
+      appBar: AppBar(
+        title: const Text('Choira Music'),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.favorite),
+            tooltip: 'Favorites',
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const FavoritesScreen()),
+            ),
+          ),
+        ],
+      ),
       body: Column(
         children: [
           Padding(
