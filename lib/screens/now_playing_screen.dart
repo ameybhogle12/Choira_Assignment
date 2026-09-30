@@ -101,11 +101,6 @@ class NowPlayingScreen extends StatelessWidget {
                       icon: const Icon(Icons.skip_next),
                       onPressed: player.hasNext ? player.next : null,
                     ),
-                    IconButton(
-                      iconSize: 36,
-                      icon: const Icon(Icons.shuffle),
-                      onPressed: player.playRandomSong,
-                    ),
                   ],
                 ),
               ],

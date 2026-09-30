@@ -81,11 +81,11 @@ class PlayerProvider extends ChangeNotifier {
     await _playCurrent();
   }
 
-  Future<void> playRandomSong() async {
-    if (_queue.isEmpty) return;
-    _currentIndex = Random().nextInt(_queue.length);
-    await _playCurrent();
-  }
+  // Future<void> playRandomSong() async {
+  //   if (_queue.isEmpty) return;
+  //   _currentIndex = Random().nextInt(_queue.length);
+  //   await _playCurrent();
+  // }
 
   Future<void> seek(Duration position) => _player.seek(position);
 
